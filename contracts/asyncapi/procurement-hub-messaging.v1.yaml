@@ -1,0 +1,20 @@
+asyncapi: '2.6.0'
+info:
+  title: Procurement Hub Dual-Broker Messaging Contracts
+  version: '1.0.0'
+  description: Separates RabbitMQ task commands (ex.ph.commands) from Kafka domain events (ph.*.events).
+channels:
+  ph.sourcing.events:
+    description: Durable Kafka topic owned by SVC-03 (procurement-service). Partition key = tenantId.
+    publish:
+      message:
+        name: CatalogUnitRegistered
+        payload:
+          $ref: '../schemas/event-envelope.v1.json'
+  ex.ph.commands/cmd.notification.inapp:
+    description: RabbitMQ command routed to q.notifications.inapp (SVC-09) with DLQ q.notifications.dlq.
+    publish:
+      message:
+        name: NotifyCatalogUnitRegistered
+        payload:
+          $ref: '../schemas/event-envelope.v1.json'

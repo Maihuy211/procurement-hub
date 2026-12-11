@@ -1,0 +1,23 @@
+server:
+  port: ${SVC_01_PORT:8081}
+
+spring:
+  application:
+    name: identity-org-service
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${PH_SVC_01_DB:db_identity_org}
+    username: ${PH_SVC_01_USER:ph_svc_01_app}
+    password: ${PH_SVC_01_PASSWORD:change_me}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus

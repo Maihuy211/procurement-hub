@@ -1,0 +1,9 @@
+[project]
+name = "procurement-hub-ai-service"
+version = "0.1.0"
+description = "Independent FastAPI AI Assistant foundation for Procurement Hub (SVC-11)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

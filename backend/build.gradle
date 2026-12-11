@@ -1,0 +1,6 @@
+// Root backend build orchestration.
+// Individual services apply convention plugins from build-logic/ and own their runtime dependencies.
+allprojects {
+    group = 'com.procurementhub'
+    version = '0.1.0-SNAPSHOT'
+}

@@ -1,0 +1,23 @@
+server:
+  port: ${SVC_04_PORT:8084}
+
+spring:
+  application:
+    name: approval-service
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${PH_SVC_04_DB:db_approval}
+    username: ${PH_SVC_04_USER:ph_svc_04_app}
+    password: ${PH_SVC_04_PASSWORD:change_me}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus

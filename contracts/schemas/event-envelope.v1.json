@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://procurementhub.local/schemas/event-envelope.v1.json",
+  "title": "Procurement Hub Kafka Event Envelope v1",
+  "type": "object",
+  "required": ["eventId", "eventType", "schemaVersion", "tenantId"],
+  "properties": {
+    "eventId": { "type": "string", "format": "uuid" },
+    "eventType": { "type": "string", "minLength": 1 },
+    "schemaVersion": { "type": "string", "pattern": "^v[0-9]+$" },
+    "tenantId": { "type": "string", "format": "uuid" }
+  }
+}

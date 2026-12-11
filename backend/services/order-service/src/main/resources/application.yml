@@ -1,0 +1,23 @@
+server:
+  port: ${SVC_05_PORT:8085}
+
+spring:
+  application:
+    name: order-service
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${PH_SVC_05_DB:db_order}
+    username: ${PH_SVC_05_USER:ph_svc_05_app}
+    password: ${PH_SVC_05_PASSWORD:change_me}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus

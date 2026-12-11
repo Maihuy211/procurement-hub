@@ -1,0 +1,67 @@
+server:
+  port: ${GATEWAY_PORT:8080}
+
+spring:
+  application:
+    name: api-gateway
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:change_me_redis}
+  cloud:
+    gateway:
+      routes:
+        - id: svc-01-identity-org
+          uri: ${SVC_01_URL:http://localhost:8081}
+          predicates:
+            - Path=/api/v1/identity/**,/api/v1/organizations/**,/api/v1/audit/**
+        - id: svc-02-supplier
+          uri: ${SVC_02_URL:http://localhost:8082}
+          predicates:
+            - Path=/api/v1/suppliers/**
+        - id: svc-03-procurement
+          uri: ${SVC_03_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/v1/procurement/**,/api/v1/rfqs/**,/api/v1/quotations/**
+        - id: svc-04-approval
+          uri: ${SVC_04_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/v1/approvals/**
+        - id: svc-05-order
+          uri: ${SVC_05_URL:http://localhost:8085}
+          predicates:
+            - Path=/api/v1/orders/**,/api/v1/contracts/**
+        - id: svc-06-warehouse
+          uri: ${SVC_06_URL:http://localhost:8086}
+          predicates:
+            - Path=/api/v1/warehouse/**
+        - id: svc-07-finance
+          uri: ${SVC_07_URL:http://localhost:8087}
+          predicates:
+            - Path=/api/v1/finance/**,/api/v1/budgets/**,/api/v1/invoices/**,/api/v1/payments/**
+        - id: svc-08-document
+          uri: ${SVC_08_URL:http://localhost:8088}
+          predicates:
+            - Path=/api/v1/documents/**
+        - id: svc-09-notification
+          uri: ${SVC_09_URL:http://localhost:8089}
+          predicates:
+            - Path=/api/v1/notifications/**
+        - id: svc-10-analytics
+          uri: ${SVC_10_URL:http://localhost:8091}
+          predicates:
+            - Path=/api/v1/analytics/**
+        - id: svc-11-ai
+          uri: ${AI_SERVICE_URL:http://localhost:8090}
+          predicates:
+            - Path=/api/v1/ai/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: when_authorized

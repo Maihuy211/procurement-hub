@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://procurementhub.local/schemas/error-envelope.v1.json",
+  "title": "Procurement Hub Standard Error Envelope v1",
+  "type": "object",
+  "required": ["error"],
+  "properties": {
+    "error": {
+      "type": "object",
+      "required": ["code", "message", "timestamp"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^ERR-[A-Z0-9_-]+$" },
+        "message": { "type": "string", "minLength": 1 },
+        "correlationId": { "type": ["string", "null"] },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "details": { "type": "object", "additionalProperties": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
