@@ -1,0 +1,14 @@
+plugins {
+    id 'java-library'
+    id 'procurement.java-conventions'
+}
+
+dependencies {
+    implementation platform("org.springframework.boot:spring-boot-dependencies:${libs.versions.springBoot.get()}")
+    api 'com.fasterxml.jackson.core:jackson-databind'
+    api 'com.fasterxml.jackson.datatype:jackson-datatype-jsr310'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.assertj:assertj-core'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}

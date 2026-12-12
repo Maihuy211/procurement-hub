@@ -2,6 +2,15 @@ plugins {
     id 'java'
 }
 
+// Windows C++ launcher reads @argfile classpath using ANSI codepage, corrupting non-ASCII paths (e.g. OneDrive Unicode).
+// Relocate build outputs only when running under a non-ASCII Windows workspace path; CI/Linux keeps standard build/.
+if (System.getProperty('os.name').toLowerCase().contains('win')
+        && projectDir.absolutePath.chars().anyMatch { it > 127 }) {
+    def safeBuildRoot = new File(System.getProperty('user.home'), '.gradle/ph-build')
+    def subPath = rootProject.projectDir.toPath().relativize(projectDir.toPath()).toString() ?: 'root'
+    layout.buildDirectory.set(new File(safeBuildRoot, subPath))
+}
+
 java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21

@@ -15,6 +15,7 @@ dependencyResolutionManagement {
 
 rootProject.name = 'procurement-hub-backend'
 
+include 'shared-kernel'
 include 'api-gateway'
 include 'services:identity-org-service'
 include 'services:supplier-service'

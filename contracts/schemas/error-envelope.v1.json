@@ -1,19 +1,30 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://procurementhub.local/schemas/error-envelope.v1.json",
-  "title": "Procurement Hub Standard Error Envelope v1",
+  "title": "Procurement Hub Standard Error Envelope v2.2 (SRS Section 12.6)",
   "type": "object",
   "required": ["error"],
   "properties": {
     "error": {
       "type": "object",
-      "required": ["code", "message", "timestamp"],
+      "required": ["code", "message", "fieldErrors", "correlationId", "timestamp"],
       "properties": {
-        "code": { "type": "string", "pattern": "^ERR-[A-Z0-9_-]+$" },
+        "code": { "type": "string", "pattern": "^ERR-[A-Z0-9-]+$" },
         "message": { "type": "string", "minLength": 1 },
+        "fieldErrors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["field", "message"],
+            "properties": {
+              "field": { "type": "string", "minLength": 1 },
+              "message": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          }
+        },
         "correlationId": { "type": ["string", "null"] },
-        "timestamp": { "type": "string", "format": "date-time" },
-        "details": { "type": "object", "additionalProperties": { "type": "string" } }
+        "timestamp": { "type": "string", "format": "date-time" }
       },
       "additionalProperties": false
     }
