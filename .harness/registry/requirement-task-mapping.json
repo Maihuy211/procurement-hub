@@ -1,0 +1,2160 @@
+{
+  "schema_version": "1.0.0",
+  "source_excel": "Procurement_Hub_Project_Plan.xlsx",
+  "source_srs_index": "docs/srs/requirement-index.json",
+  "status_summary": {
+    "CONFLICT": 18,
+    "PARTIAL_MAPPING": 33,
+    "VERIFIED_MAPPING": 15
+  },
+  "mappings": [
+    {
+      "task_id": "T01",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T02",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-001/007: Excel lists 8 DBs while SRS Ch.11 defines 11 DBs + _migrator/_app roles (resolved via DEC-001/004)"
+    },
+    {
+      "task_id": "T03",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T04",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T05",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T06",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-005: Excel shorthand /pr/**,/po/**,/gr/**,/finance/** differs from SRS Appendix G canonical routes (resolved via DEC-004)"
+    },
+    {
+      "task_id": "T07",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [
+        "SEC-021"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T08",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [
+        "MOD-01"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-011: Platform Admin mandatory MFA (DEC-005) added to F02 MVP scope"
+    },
+    {
+      "task_id": "T09",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-004/011: Endpoint method & MFA claim must follow SRS API-AUTH-011 (DELETE /sessions/{id}) and DEC-005"
+    },
+    {
+      "task_id": "T10",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T11",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-002",
+        "API-INT-003"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-005: Must expose /api/v1/platform/** & /api/v1/org/** instead of /tenants or /companies"
+    },
+    {
+      "task_id": "T12",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T13",
+      "feature_id": "F03",
+      "module_ids": [
+        "MOD-05"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-003",
+        "BR-009",
+        "BR-010",
+        "BR-011",
+        "FR-SUP-001",
+        "FR-SUP-002",
+        "FR-SUP-003",
+        "FR-SUP-004",
+        "FR-SUP-005",
+        "MOD-05"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T14",
+      "feature_id": "F03",
+      "module_ids": [
+        "MOD-05"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-001",
+        "API-INT-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-003",
+        "BR-009",
+        "BR-010",
+        "BR-011",
+        "FR-SUP-001",
+        "FR-SUP-002",
+        "FR-SUP-003",
+        "FR-SUP-004",
+        "FR-SUP-005",
+        "MOD-05"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-005: Must follow /api/v1/auth/register & /api/v1/supplier-portal/* per Appendix G"
+    },
+    {
+      "task_id": "T15",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T16",
+      "feature_id": "F04",
+      "module_ids": [
+        "MOD-04",
+        "MOD-06",
+        "MOD-07"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-007",
+        "BR-008",
+        "BR-013",
+        "BR-014",
+        "BR-015",
+        "BR-016",
+        "ENT-031",
+        "ENT-032",
+        "ENT-033",
+        "ENT-034",
+        "FR-BUD-001",
+        "FR-BUD-002",
+        "FR-BUD-003",
+        "FR-BUD-004",
+        "FR-CAT-001",
+        "FR-CAT-002",
+        "FR-CAT-003",
+        "FR-PR-001",
+        "FR-PR-002",
+        "FR-PR-003",
+        "FR-PR-004",
+        "MOD-04",
+        "MOD-06",
+        "MOD-07",
+        "UC-09",
+        "UC-10",
+        "UC-14"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T17",
+      "feature_id": "F04",
+      "module_ids": [
+        "MOD-04",
+        "MOD-06",
+        "MOD-07"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-010"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-007",
+        "BR-008",
+        "BR-013",
+        "BR-014",
+        "BR-015",
+        "BR-016",
+        "ENT-031",
+        "ENT-032",
+        "ENT-033",
+        "ENT-034",
+        "FR-BUD-001",
+        "FR-BUD-002",
+        "FR-BUD-003",
+        "FR-BUD-004",
+        "FR-CAT-001",
+        "FR-CAT-002",
+        "FR-CAT-003",
+        "FR-PR-001",
+        "FR-PR-002",
+        "FR-PR-003",
+        "FR-PR-004",
+        "MOD-04",
+        "MOD-06",
+        "MOD-07",
+        "UC-09",
+        "UC-10",
+        "UC-14"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T18",
+      "feature_id": "F04",
+      "module_ids": [
+        "MOD-04",
+        "MOD-06",
+        "MOD-07"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-007",
+        "BR-008",
+        "BR-013",
+        "BR-014",
+        "BR-015",
+        "BR-016",
+        "ENT-031",
+        "ENT-032",
+        "ENT-033",
+        "ENT-034",
+        "FR-BUD-001",
+        "FR-BUD-002",
+        "FR-BUD-003",
+        "FR-BUD-004",
+        "FR-CAT-001",
+        "FR-CAT-002",
+        "FR-CAT-003",
+        "FR-PR-001",
+        "FR-PR-002",
+        "FR-PR-003",
+        "FR-PR-004",
+        "MOD-04",
+        "MOD-06",
+        "MOD-07",
+        "UC-09",
+        "UC-10",
+        "UC-14"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-004/008: Must use SRS ENT-032 product_units & purchase_requisition_items rather than legacy catalog_units/units"
+    },
+    {
+      "task_id": "T19",
+      "feature_id": "F04",
+      "module_ids": [
+        "MOD-04",
+        "MOD-06",
+        "MOD-07"
+      ],
+      "explicit_srs_ids": [
+        "SEC-007"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-007",
+        "BR-008",
+        "BR-013",
+        "BR-014",
+        "BR-015",
+        "BR-016",
+        "ENT-031",
+        "ENT-032",
+        "ENT-033",
+        "ENT-034",
+        "FR-BUD-001",
+        "FR-BUD-002",
+        "FR-BUD-003",
+        "FR-BUD-004",
+        "FR-CAT-001",
+        "FR-CAT-002",
+        "FR-CAT-003",
+        "FR-PR-001",
+        "FR-PR-002",
+        "FR-PR-003",
+        "FR-PR-004",
+        "MOD-04",
+        "MOD-06",
+        "MOD-07",
+        "UC-09",
+        "UC-10",
+        "UC-14"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-004/005: Must use /api/v1/purchase-requisitions/** instead of /pr"
+    },
+    {
+      "task_id": "T20",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T21",
+      "feature_id": "F04",
+      "module_ids": [
+        "MOD-04",
+        "MOD-06",
+        "MOD-07"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-010",
+        "SAGA-01",
+        "TC-DIST-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-007",
+        "BR-008",
+        "BR-013",
+        "BR-014",
+        "BR-015",
+        "BR-016",
+        "ENT-031",
+        "ENT-032",
+        "ENT-033",
+        "ENT-034",
+        "FR-BUD-001",
+        "FR-BUD-002",
+        "FR-BUD-003",
+        "FR-BUD-004",
+        "FR-CAT-001",
+        "FR-CAT-002",
+        "FR-CAT-003",
+        "FR-PR-001",
+        "FR-PR-002",
+        "FR-PR-003",
+        "FR-PR-004",
+        "MOD-04",
+        "MOD-06",
+        "MOD-07",
+        "UC-09",
+        "UC-10",
+        "UC-14"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T22",
+      "feature_id": "F05",
+      "module_ids": [
+        "MOD-09"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-016",
+        "BR-017",
+        "BR-018",
+        "BR-019",
+        "FR-APR-001",
+        "FR-APR-002",
+        "FR-APR-003",
+        "MOD-09",
+        "UC-19",
+        "UC-20"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use SRS ENT-040..047 entity/table names"
+    },
+    {
+      "task_id": "T23",
+      "feature_id": "F05",
+      "module_ids": [
+        "MOD-09"
+      ],
+      "explicit_srs_ids": [
+        "ERR-APR-001"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-016",
+        "BR-017",
+        "BR-018",
+        "BR-019",
+        "FR-APR-001",
+        "FR-APR-002",
+        "FR-APR-003",
+        "MOD-09",
+        "UC-19",
+        "UC-20"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-005: Must use API-APR-003 POST /api/v1/approvals/{requestId}/actions"
+    },
+    {
+      "task_id": "T24",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T25",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T26",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T27",
+      "feature_id": "F05",
+      "module_ids": [
+        "MOD-09"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-016",
+        "BR-017",
+        "BR-018",
+        "BR-019",
+        "FR-APR-001",
+        "FR-APR-002",
+        "FR-APR-003",
+        "MOD-09",
+        "UC-19",
+        "UC-20"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T28",
+      "feature_id": "F02",
+      "module_ids": [
+        "MOD-01",
+        "MOD-02",
+        "MOD-03"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-001",
+        "BR-002",
+        "BR-004",
+        "BR-005",
+        "ENT-006",
+        "ENT-012",
+        "ENT-013",
+        "FR-AUTH-001",
+        "FR-AUTH-002",
+        "FR-AUTH-003",
+        "FR-AUTH-004",
+        "FR-AUTH-005",
+        "FR-AUTH-006",
+        "FR-AUTH-007",
+        "FR-AUTH-008",
+        "FR-ORG-001",
+        "FR-ORG-002",
+        "FR-ORG-003",
+        "FR-PLAT-001",
+        "FR-PLAT-002",
+        "FR-PLAT-003",
+        "FR-PLAT-004",
+        "FR-PLAT-005",
+        "MOD-01",
+        "MOD-02",
+        "MOD-03",
+        "UC-05",
+        "UC-07",
+        "UC-08"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T29",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T30",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T31",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "TC-AUTH-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T32",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "ERR-APR-001",
+        "SAGA-01",
+        "TC-DIST-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T33",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T34",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T35",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-052 rfq_clarifications + ENT-049 rfq_versions"
+    },
+    {
+      "task_id": "T36",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T37",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-081 notification_templates & ENT-082 notifications instead of email_logs"
+    },
+    {
+      "task_id": "T38",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [
+        "API-NOTI-001",
+        "API-NOTI-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-005: API-NOTI-004 uses POST /api/v1/notifications/read-all"
+    },
+    {
+      "task_id": "T39",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [
+        "SEC-007"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T40",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-057 quotation_evaluations & ENT-059 supplier_award_items"
+    },
+    {
+      "task_id": "T41",
+      "feature_id": "F06",
+      "module_ids": [
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-005"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "API-NOTI-001",
+        "API-NOTI-002",
+        "API-NOTI-003",
+        "API-NOTI-004",
+        "BR-011",
+        "BR-012",
+        "BR-014",
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "ENT-044",
+        "ENT-053",
+        "ENT-054",
+        "ENT-055",
+        "ENT-081",
+        "ENT-082",
+        "FR-EVAL-001",
+        "FR-EVAL-002",
+        "FR-EVAL-003",
+        "FR-NOTI-001",
+        "FR-NOTI-002",
+        "FR-QUO-001",
+        "FR-QUO-002",
+        "FR-QUO-003",
+        "FR-RFQ-001",
+        "FR-RFQ-002",
+        "FR-RFQ-003",
+        "MOD-10",
+        "MOD-11",
+        "MOD-12",
+        "MOD-19",
+        "UC-22",
+        "UC-23",
+        "UC-24",
+        "UC-25",
+        "UC-26",
+        "UC-37"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T42",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T43",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T44",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T45",
+      "feature_id": "F07",
+      "module_ids": [
+        "MOD-13",
+        "MOD-15"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-008",
+        "BR-011",
+        "BR-014",
+        "BR-015",
+        "BR-025",
+        "BR-026",
+        "ENT-030",
+        "ENT-063",
+        "FR-GR-001",
+        "FR-GR-002",
+        "FR-GR-003",
+        "FR-PO-001",
+        "FR-PO-002",
+        "FR-PO-003",
+        "FR-PO-004",
+        "MOD-13",
+        "MOD-15",
+        "UC-30",
+        "UC-31"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-063 purchase_order_items & ENT-064 purchase_order_revisions"
+    },
+    {
+      "task_id": "T46",
+      "feature_id": "F07",
+      "module_ids": [
+        "MOD-13",
+        "MOD-15"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-005",
+        "API-INT-008",
+        "API-INT-010",
+        "SAGA-02",
+        "TC-DIST-005"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-008",
+        "BR-011",
+        "BR-014",
+        "BR-015",
+        "BR-025",
+        "BR-026",
+        "ENT-030",
+        "ENT-063",
+        "FR-GR-001",
+        "FR-GR-002",
+        "FR-GR-003",
+        "FR-PO-001",
+        "FR-PO-002",
+        "FR-PO-003",
+        "FR-PO-004",
+        "MOD-13",
+        "MOD-15",
+        "UC-30",
+        "UC-31"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T47",
+      "feature_id": "F07",
+      "module_ids": [
+        "MOD-13",
+        "MOD-15"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-008",
+        "BR-011",
+        "BR-014",
+        "BR-015",
+        "BR-025",
+        "BR-026",
+        "ENT-030",
+        "ENT-063",
+        "FR-GR-001",
+        "FR-GR-002",
+        "FR-GR-003",
+        "FR-PO-001",
+        "FR-PO-002",
+        "FR-PO-003",
+        "FR-PO-004",
+        "MOD-13",
+        "MOD-15",
+        "UC-30",
+        "UC-31"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T48",
+      "feature_id": "F07",
+      "module_ids": [
+        "MOD-13",
+        "MOD-15"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-008",
+        "BR-011",
+        "BR-014",
+        "BR-015",
+        "BR-025",
+        "BR-026",
+        "ENT-030",
+        "ENT-063",
+        "FR-GR-001",
+        "FR-GR-002",
+        "FR-GR-003",
+        "FR-PO-001",
+        "FR-PO-002",
+        "FR-PO-003",
+        "FR-PO-004",
+        "MOD-13",
+        "MOD-15",
+        "UC-30",
+        "UC-31"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-066 goods_receipt_items"
+    },
+    {
+      "task_id": "T49",
+      "feature_id": "F07",
+      "module_ids": [
+        "MOD-13",
+        "MOD-15"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-008"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-006",
+        "BR-008",
+        "BR-011",
+        "BR-014",
+        "BR-015",
+        "BR-025",
+        "BR-026",
+        "ENT-030",
+        "ENT-063",
+        "FR-GR-001",
+        "FR-GR-002",
+        "FR-GR-003",
+        "FR-PO-001",
+        "FR-PO-002",
+        "FR-PO-003",
+        "FR-PO-004",
+        "MOD-13",
+        "MOD-15",
+        "UC-30",
+        "UC-31"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T50",
+      "feature_id": "F08",
+      "module_ids": [
+        "MOD-16",
+        "MOD-17",
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-027",
+        "BR-028",
+        "BR-029",
+        "BR-032",
+        "ENT-019",
+        "ENT-044",
+        "ENT-071",
+        "ENT-072",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "FR-INV-001",
+        "FR-INV-002",
+        "FR-INV-003",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "FR-PAY-003",
+        "MOD-16",
+        "MOD-17",
+        "MOD-23",
+        "UC-32",
+        "UC-33",
+        "UC-34",
+        "UC-35",
+        "UC-42"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-008: Must use ENT-093 po_match_snapshots, ENT-094 gr_accepted_snapshots, ENT-073 invoice_matchings, ENT-090 webhook_events"
+    },
+    {
+      "task_id": "T51",
+      "feature_id": "F08",
+      "module_ids": [
+        "MOD-16",
+        "MOD-17",
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "API-INT-009"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-027",
+        "BR-028",
+        "BR-029",
+        "BR-032",
+        "ENT-019",
+        "ENT-044",
+        "ENT-071",
+        "ENT-072",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "FR-INV-001",
+        "FR-INV-002",
+        "FR-INV-003",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "FR-PAY-003",
+        "MOD-16",
+        "MOD-17",
+        "MOD-23",
+        "UC-32",
+        "UC-33",
+        "UC-34",
+        "UC-35",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T52",
+      "feature_id": "F08",
+      "module_ids": [
+        "MOD-16",
+        "MOD-17",
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-027",
+        "BR-028",
+        "BR-029",
+        "BR-032",
+        "ENT-019",
+        "ENT-044",
+        "ENT-071",
+        "ENT-072",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "FR-INV-001",
+        "FR-INV-002",
+        "FR-INV-003",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "FR-PAY-003",
+        "MOD-16",
+        "MOD-17",
+        "MOD-23",
+        "UC-32",
+        "UC-33",
+        "UC-34",
+        "UC-35",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T53",
+      "feature_id": "F08",
+      "module_ids": [
+        "MOD-16",
+        "MOD-17",
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-027",
+        "BR-028",
+        "BR-029",
+        "BR-032",
+        "ENT-019",
+        "ENT-044",
+        "ENT-071",
+        "ENT-072",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "FR-INV-001",
+        "FR-INV-002",
+        "FR-INV-003",
+        "FR-PAY-001",
+        "FR-PAY-002",
+        "FR-PAY-003",
+        "MOD-16",
+        "MOD-17",
+        "MOD-23",
+        "UC-32",
+        "UC-33",
+        "UC-34",
+        "UC-35",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T54",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "SAGA-02"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T55",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T56",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T57",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T58",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "API-NOTI-004"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T59",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "SEC-006",
+        "SEC-007",
+        "SEC-021"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T60",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [
+        "SAGA-02",
+        "TC-DIST-001",
+        "TC-DIST-005",
+        "TC-GR-004",
+        "TC-INV-005"
+      ],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "VERIFIED_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T61",
+      "feature_id": "F01",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T62",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T63",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T64",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T65",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "PARTIAL_MAPPING",
+      "conflict_note": null
+    },
+    {
+      "task_id": "T66",
+      "feature_id": "F09",
+      "module_ids": [
+        "MOD-23"
+      ],
+      "explicit_srs_ids": [],
+      "unresolved_ids": [],
+      "sample_module_requirements": [
+        "BR-029",
+        "BR-032",
+        "ENT-087",
+        "ENT-088",
+        "ENT-089",
+        "ENT-090",
+        "FR-AUD-001",
+        "FR-AUD-002",
+        "MOD-23",
+        "UC-42"
+      ],
+      "traceability_status": "CONFLICT",
+      "conflict_note": "CONF-012: Excel 'push sach len github.com' conflicts with DEC-007 no-auto-push rule; human approval required"
+    }
+  ]
+}
