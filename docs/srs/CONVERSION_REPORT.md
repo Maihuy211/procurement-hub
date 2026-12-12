@@ -3,7 +3,7 @@
 - **Tài liệu nguồn**: `Procurement_Hub_SRS.pdf` (`PH-SRS-2026-004`, Version `2.2`, Baseline Date `11/12/2026 04:19 ICT`, `687` trang, `40,009,511` bytes)
 - **Thư mục đích**: `procurement-hub/docs/srs/`
 - **Quyết định ánh xạ áp dụng**: `DEC-006` (`docs/architecture/DECISION_LOG.md`) — ánh xạ tệp `01..15` theo đúng 15 chương thực tế của PDF v2.2.
-- **Trạng thái nghiệm thu chuyển đổi**: Hoàn tất trích xuất, lập chỉ mục và đối chiếu tự động không lỗi liên kết (`CONVERSION CHECKS PASSED` — kèm ghi chú phạm vi cần kiểm tra thủ công bên dưới theo quy tắc 2.3).
+- **Trạng thái kiểm định Stage B (`UH-002..UH-004`)**: **`VERIFIED_COMPLETE`** — đã kiểm tra đầy đủ 15 chương + 14 phụ lục + 7 chỉ mục + `requirement-index.json` (`712` bản ghi) đối chiếu trực tiếp với `Procurement_Hub_SRS.pdf`. Xem thêm: [SRS_INTEGRITY_AUDIT.md](./SRS_INTEGRITY_AUDIT.md), [SRS_GAP_REGISTER.md](./SRS_GAP_REGISTER.md), [SRS_TRACEABILITY_MATRIX.md](./SRS_TRACEABILITY_MATRIX.md), và [requirement-index.json](./requirement-index.json).
 
 ---
 

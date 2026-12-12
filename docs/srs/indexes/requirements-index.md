@@ -4,7 +4,7 @@ Tổng hợp chỉ mục từ SRS v2.2: `74` FR, `32` BR, `42` UC, `20` NFR, `24
 
 ## 1. Functional Requirements (`FR-*`: 74)
 
-| FR ID | Module | Ưu tiên | Tên yêu cầu chức năng | UC / BR liên quan | Trang PDF |
+| FR ID | Module | Tên yêu cầu chức năng | Mô tả tóm tắt | Ưu tiên | Trang PDF |
 |---|---|---|---|---|---|
 | `FR-AUTH-001` | `MOD-01` | Đăng ký tài khoản Buyer Admin / Supplier (Account Registration) | Hệ thống cho phép đăng ký tài khoản mới cho doanh nghiệp (khi tạo Tenant) hoặc tài khoản Nhà cung cấp tự đăng ký với kiểm tra email hợp lệ và độ mạnh mật khẩu. | Critical  | [p.540](../appendices/appendix-c.md) |
 | `FR-AUTH-002` | `MOD-01` | Xác thực tài khoản qua email (Account Email Verification) | Gửi token xác minh có thời hạn về email đã đăng ký để kích hoạt trạng thái ACTIVE trước khi đăng nhập lần đầu. | High  | [p.540](../appendices/appendix-c.md) |
@@ -83,7 +83,7 @@ Tổng hợp chỉ mục từ SRS v2.2: `74` FR, `32` BR, `42` UC, `20` NFR, `24
 
 ## 2. Business Rules (`BR-001`..`BR-032`: 32)
 
-| BR ID | Module | Tên / Mô tả quy tắc nghiệp vụ | Điều kiện / Ràng buộc | Trang PDF |
+| BR ID | Tên quy tắc nghiệp vụ | Module | Điều kiện / Ràng buộc | Trang PDF |
 |---|---|---|---|---|
 | `BR-001` | `Cách ly dữ liệu đa tổ chức tuyệt đối xuyên Microservices (Absolute Tenant Isolation)` | MOD-01, MOD-02 | Mọi truy vấn và thao tác dữ liệu Buyer thuộc Tenant bắt buộc lấy tenant_id từ Signed Internal Context do GW-01 API Gateway cấp (từ JWT.tenant_id, luôn là nguồn chuẩn). Header X-Tenant-Id từ Client là tùy chọn; nếu Client gửi lên mà khác JWT.tenant_id -> chặn tức thì HTTP 403 (ERR-PLAT-001); GW-01 strip sạch header X-Tenant-Id thô trước khi chuyển xuống Microservice sở hữu DB riêng. Tất cả Entity Tenant-Scoped trên 11 Services | [p.549](../appendices/appendix-d.md) |
 | `BR-002` | `Vô hiệu hóa phiên tức thì khi thay đổi quyền hoặc tạm ngừng Tenant` | MOD-01, MOD-02 | Khi tài khoản bị khóa/đổi vai trò hoặc Tenant bị chuyển sang SUSPENDED, auth_version / cache trạng thái được cập nhật ngay trong Redis để từ chối mọi JWT cũ ở request kế tiếp. User, SupplierAccount, Tenant, UserSession | [p.549](../appendices/appendix-d.md) |
@@ -120,7 +120,7 @@ Tổng hợp chỉ mục từ SRS v2.2: `74` FR, `32` BR, `42` UC, `20` NFR, `24
 
 ## 3. Use Cases (`UC-01`..`UC-42`: 42)
 
-| UC ID | Module | Tác nhân chính | Tên Use Case | FR / BR liên quan | Trang PDF |
+| UC ID | Module | Tên Use Case | Tác nhân chính | Ưu tiên | Trang PDF |
 |---|---|---|---|---|---|
 | `UC-01` | `MOD-01` | Đăng ký và xác minh tài khoản (Account Registration & Verification) | Company Admin / Supplier | Critical  | [p.555](../appendices/appendix-e.md) |
 | `UC-02` | `MOD-01` | Đăng nhập, MFA Platform Admin, làm mới token và quản lý phiên (Login, Mandatory Platform MFA & Session Management) | All Authenticated Actors | Critical  | [p.555](../appendices/appendix-e.md) |
@@ -170,9 +170,9 @@ Tổng hợp chỉ mục từ SRS v2.2: `74` FR, `32` BR, `42` UC, `20` NFR, `24
 | NFR ID | Tên yêu cầu | Ưu tiên | Tiêu chí nghiệm thu | Trang PDF |
 |---|---|---|---|---|
 | `NFR-PERF-001` | Hiệu năng phản hồi giao dịch API chuẩn qua API Gateway [PROPOSED Thresholds] | High | Chỉ tiêu đề xuất nội bộ [PROPOSED – chưa chốt SLA vận hành]: p95 <= 500ms cho truy vấn chỉ mục / Dashboard Analytics từ CQRS Read DB và <= 1200ms cho giao dịch đồng bộ xuyên <= 2 services có khóa DB; tuyệt đối tránh chuỗi gọi REST nối tiếp > 2 bước. | [p.248](../09-non-functional-requirements.md) |
-| `NFR-PERF-002` | Thời gian xử lý tác vụ bất đồng bộ (RabbitMQ) và luồng sự kiện (Kafka) [PROPOSED] | Medium |  | [p.248](../09-non-functional-requirements.md) |
+| `NFR-PERF-002` | Thời gian xử lý tác vụ bất đồng bộ (RabbitMQ) và luồng sự kiện (Kafka) [PROPOSED] | Medium | [PROPOSED] API kích hoạt tác vụ bất đồng bộ trả HTTP 202 trong <= 2 giây; độ trễ đồng bộ Eventual Consistency mục tiêu p95 <= 5 giây trên mạng nội bộ; kích hoạt cảnh báo khi Consumer Lag > 1,000 messages hoặc độ trễ xử lý > 60 giây (hiệu chỉnh sau benchmark). | [p.248–249](../09-non-functional-requirements.md) |
 | `NFR-SCAL-001` | Khả năng mở rộng độc lập theo từng Microservice [CONFIRMED Architecture / PROPOSED Scaling] | High | [CONFIRMED] Mọi Domain Service thiết kế không trạng thái cục bộ (state đặt ở DB riêng hoặc Redis) cho phép nhân bản độc lập từng service (ví dụ nhân bản Procurement/Notification/AI riêng biệt khi cao điểm RFQ mà không cần nhân bản Finance). | [p.249](../09-non-functional-requirements.md) |
-| `NFR-AVAIL-001` | Tính sẵn sàng, Circuit Breaker và Degraded Mode an toàn [CONFIRMED / PROPOSED] |  |  | [p.249](../09-non-functional-requirements.md) |
+| `NFR-AVAIL-001` | Tính sẵn sàng, Circuit Breaker và Degraded Mode an toàn [CONFIRMED / PROPOSED] | High | Khi AI Service, Notification hoặc Analytics gặp sự cố tạm thời, quy trình mua sắm giao dịch cốt lõi (PR, Approval, PO, GR, Invoice, Payment) tiếp tục hoạt động với Fallback thủ công an toàn; Graceful Shutdown [PROPOSED: 30s] bảo toàn transaction đang mở. | [p.249–250](../09-non-functional-requirements.md) |
 | `NFR-REL-001` | Độ tin cậy Dual-Broker (RabbitMQ DLQ & Kafka Outbox/DLT) [CONFIRMED] | Critical | [CONFIRMED] 100% sự kiện miền liên service dùng Transactional Outbox bảo đảm không mất sự kiện khi DB commit; mọi Consumer bắt buộc Idempotent qua processed_events; thông điệp lỗi quá số lần Retry đẩy sạch sang DLQ/DLT để xử lý lại an toàn. | [p.250](../09-non-functional-requirements.md) |
 | `NFR-MAINT-001` | Khả năng bảo trì theo Microservices Bounded Context & Clean Architecture [CONFIRMED] | High | [CONFIRMED] 0% truy cập trực tiếp database của service khác; bên trong mỗi service Java bảo đảm Domain Layer sạch không phụ thuộc Spring/Hibernate; hợp đồng REST & Kafka Event được kiểm chứng tương thích ngược bằng Contract Tests. | [p.251](../09-non-functional-requirements.md) |
 | `NFR-TEST-001` | Khả năng kiểm thử độc lập và tự động hóa (Automated Testability) | High | Lõi Domain và Application cho các luồng tính ngân sách, đối chiếu 3 bên, phê duyệt và tách PR có thể kiểm thử Unit Test không cần khởi động Web Server hay DB thật; Integration Test chạy tái lập được qua Testcontainers PostgreSQL. | [p.251](../09-non-functional-requirements.md) |
@@ -183,12 +183,12 @@ Tổng hợp chỉ mục từ SRS v2.2: `74` FR, `32` BR, `42` UC, `20` NFR, `24
 | `NFR-DATA-001` | Tính toàn vẹn dữ liệu tài chính cục bộ và nhất quán phân tán [CONFIRMED] | Critical | [CONFIRMED] Mọi biến động trong cùng DB Service chạy trong ACID Transaction với NUMERIC(19,4)/NUMERIC(18,4); giao dịch xuyên service bảo đảm Eventual Consistency bằng Transactional Outbox + Saga Compensation + Idempotency Keys, không có SQLFK xuyên service. | [p.254](../09-non-functional-requirements.md) |
 | `NFR-REC-001` | Khả năng sao lưu, phục hồi và Kafka Event Replay [CONFIRMED /PROPOSED] | High | [CONFIRMED] Sao lưu độc lập hoặc đồng bộ theo từng Service DB (WAL PITR) + MinIO replication; [PROPOSED Target] RPO <= 15 phút, RTO <= 2 giờ (chưa ký SLA vận hành); Analytics & Snapshots có khả năng Replay từ Kafka. | [p.254](../09-non-functional-requirements.md) |
 | `NFR-OBS-001` | Khả năng giám sát phân tán (Observability, Tracing & Broker Lag) [CONFIRMED] | High | [CONFIRMED] 100% luồng từ Frontend → Gateway → Downstream Services → RabbitMQ/Kafka → AI Service giữ nguyên X-Correlation-ID & traceparent; Grafana hiển thị tình trạng sức khỏe toàn bộ 11 Services và cả 2 Message Broker. | [p.255](../09-non-functional-requirements.md) |
-| `NFR-AUD-001` | Khả năng kiểm toán bất biến đa dịch vụ (Distributed Immutable Auditability) [CONFIRMED] | Critical |  | [p.255](../09-non-functional-requirements.md) |
+| `NFR-AUD-001` | Khả năng kiểm toán bất biến đa dịch vụ (Distributed Immutable Auditability) [CONFIRMED] | Critical | [CONFIRMED] Mọi service đều phát AuditEventRecorded qua Outbox -> Kafka ph.audit.events về Identity-Org-Governance; tài khoản ứng dụng chỉ được INSERT/SELECT (tuyệt đối không UPDATE/DELETE), che ẩn hoàn toàn secret/JWT. | [p.255–256](../09-non-functional-requirements.md) |
 | `NFR-AI-001` | Độ tin cậy và kiểm soát an toàn AI (AI Reliability & Human-in-the-Loop) [CONFIRMED] | Critical | [CONFIRMED] 100% đầu ra AI có cấu trúc xác thực qua Pydantic; AI Service không kết nối DB nghiệp vụ của service khác; Fallback thủ công tức thì khi LLM/OCR lỗi; 0 công cụ ghi phê duyệt, PO, hợp đồng hoặc thanh toán. | [p.256](../09-non-functional-requirements.md) |
-| `NFR-ISO-001` | Cách ly dữ liệu đa tổ chức xuyên Microservices (Multi-tenant Isolation) [CONFIRMED] | Critical |  | [p.256](../09-non-functional-requirements.md) |
+| `NFR-ISO-001` | Cách ly dữ liệu đa tổ chức xuyên Microservices (Multi-tenant Isolation) [CONFIRMED] | Critical | [CONFIRMED] 0% rò rỉ dữ liệu giữa Tenant A và B hoặc giữa Supplier S1 và S2; GW-01 kiểm tra X-Tenant-Id tùy chọn từ Client phải khớp JWT.tenant_id rồi xóa header client trước khi chuyển tiếp; Downstream Service chỉ tin Signed Internal Context và từ chối mọi truy vấn thiếu Tenant Predicate. | [p.256–257](../09-non-functional-requirements.md) |
 | `NFR-SEC-001` | Bảo mật vòng đời phụ thuộc, Broker & Container (Security Maintainability) [CONFIRMED] | High | [CONFIRMED] 0 secret plaintext trong Git hoặc Docker image; phân tách mạng nội bộ Docker (internal: true); kích hoạt xác thực riêng cho từng microservice vào Kafka, RabbitMQ, Redis và PostgreSQL. | [p.257](../09-non-functional-requirements.md) |
-| `NFR-DR-001` |  |  |  | [p.257](../09-non-functional-requirements.md) |
-| `NFR-AI-002` | Quản trị vòng đời mô hình AI, kiểm soát hồi quy và quay lui (AI Model Lifecycle Governance) [CONFIRMED] | High |  | [p.258](../09-non-functional-requirements.md) |
+| `NFR-DR-001` | Quản trị tính sẵn sàng SLO và phục hồi thảm họa đa dịch vụ (Availability SLO & Restore Governance) [PROPOSED Thresholds / CONFIRMED Governance] | High | [PROPOSED Thresholds - chờ Benchmark Staging trước khi ký SLA vận hành]: Availability >= 99.9% luồng P2P lõi, RPO <= 15 phút, RTO <= 2 giờ. [CONFIRMED Governance]: Phục hồi theo đúng thứ tự 4 bước (db_identity_org & Redis -> các DB nghiệp vụ -> Kafka/RabbitMQ & MinIO -> db_analytics/db_ai_vector qua Replay); luồng P2P lõi vận hành 100% thủ công khi AI/Analytics gián đoạn; lưu biên bản Restore Drill hàng quý. | [p.257–258](../09-non-functional-requirements.md) |
+| `NFR-AI-002` | Quản trị vòng đời mô hình AI, kiểm soát hồi quy và quay lui (AI Model Lifecycle Governance) [CONFIRMED] | High | [CONFIRMED] 100% mô hình LLM/OCR được khóa phiên bản phê duyệt; tuyệt đối không gửi JWT, mật khẩu hay báo giá đối thủ ra LLM thiếu cam kết Zero-Retention; 100% nâng cấp Model/Prompt phải vượt qua Evaluation Dataset (100% Pydantic pass & kháng Prompt Injection SEC-016..SEC-018) và cho phép Rollback tức thì qua LLMProviderAdapter. | [p.258–259](../09-non-functional-requirements.md) |
 
 ## 5. Concurrency & Distributed Consistency (`CONC-001`..`CONC-024`: 24)
 
