@@ -3,7 +3,8 @@
 Thumbs.db
 .idea/
 *.iml
-.vscode/
+.vscode/*
+!.vscode/mcp.json
 *.swp
 
 # Environment & Secrets
@@ -15,9 +16,35 @@ Thumbs.db
 
 # Java / Gradle
 backend/.gradle/
+backend/**/.gradle/
 backend/**/build/
 backend/**/out/
 !backend/gradle/wrapper/gradle-wrapper.jar
+
+# Frontend / TypeScript caches
+frontend/tsconfig.tsbuildinfo
+
+# Unified AI Harness Runtime, Storage & Logs
+__pycache__/
+**/__pycache__/
+*.pyc
+.harness/backups/
+.harness/storage/*.db
+.harness/storage/*.db-wal
+.harness/storage/*.db-shm
+.harness/logs/
+.harness/runtime/
+.harness/tmp/
+
+# Local Stitch plugin mirrors & upstream dev/test artifacts (Option 1)
+.agents/plugins/*
+!.agents/plugins/stitch-design/
+.agents/plugins/stitch-design/*
+!.agents/plugins/stitch-design/mcp_config.json
+.agents/skills/react-native/
+.agents/skills/**/test/
+.agents/skills/**/tests/
+.agents/skills/**/package-lock.json
 
 # Node / Frontend
 frontend/node_modules/
